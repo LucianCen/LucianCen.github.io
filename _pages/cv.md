@@ -33,6 +33,10 @@ Phylogenetics and phylodynamics, Bayesian hierarchical and spatial modeling, sim
 
 [View the publications page for full citations and DOI links.]({{ '/publications/' | relative_url }})
 
+### Manuscript in preparation
+
+- Cen S, Reich BJ, Rasmussen DA. *Nonlinear fitness maps shape mutational effect estimation and interaction attribution.*
+
 ## Conference presentations
 
 Presented at Joint Statistical Meetings, the Ecology and Evolution of Infectious Diseases Conference, and the Genetics, Genomics, and Bioinformatics Research Symposium. [Presentation details]({{ '/talks/' | relative_url }}).
